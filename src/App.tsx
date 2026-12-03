@@ -3,6 +3,8 @@ import { useI18n } from './i18n'
 import dragonMascotImg from '@/imports/ChatGPT_Image_13_ago_2026__09_46_17-removebg-preview.png'
 import logoImg from '@/imports/Recurso-2.png'
 import isotipoImg from '@/imports/cropped-Dragon-2.png'
+import christmasMascotImg from '@/imports/navidad1.png'
+import christmasLogoImg from '@/imports/navidad2.png'
 
 type SectionId = 'quienes' | 'como' | 'modelo' | 'lineas' | 'experiencia' | 'clientes' | 'gestion' | 'tecnologias' | 'contacto'
 
@@ -24,13 +26,16 @@ const C = {
   border: 'rgba(255,255,255,0.1)',
 }
 
+// Seasonal details live behind one switch so they can be removed together.
+const CHRISTMAS_THEME = true
+
 // ─────────────────────────────────────────────
 // Drakion logo — real brand asset (white version)
 // ─────────────────────────────────────────────
 function DrakionLogo({ scale = 1 }: { scale?: number }) {
   return (
     <img
-      src={logoImg}
+      src={CHRISTMAS_THEME ? christmasLogoImg : logoImg}
       alt="Drakion Tech"
       style={{ height: 38 * scale, width: 'auto', display: 'block', objectFit: 'contain' }}
     />
@@ -56,7 +61,7 @@ function DragonBadge({ size = 36 }: { size?: number }) {
 function DragonMascot({ size = 280, style }: { size?: number; style?: React.CSSProperties }) {
   return (
     <img
-      src={dragonMascotImg}
+      src={CHRISTMAS_THEME ? christmasMascotImg : dragonMascotImg}
       alt="Drakion Tech mascot dragon"
       width={size}
       height={size}
@@ -138,6 +143,38 @@ function BgDecor() {
         <DragonMascot size={520} />
       </div>
     </>
+  )
+}
+
+function ChristmasDecor() {
+  if (!CHRISTMAS_THEME) return null
+  return (
+    <div aria-hidden="true" style={{ position: 'fixed', inset: 0, overflow: 'hidden', pointerEvents: 'none', zIndex: 0 }}>
+      <svg viewBox="0 0 1200 74" preserveAspectRatio="none" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '58px', opacity: 0.52 }}>
+        <path d="M0 8 C180 54 300 54 480 8 S780 -26 960 8 S1120 48 1200 14" fill="none" stroke="#E4E5F2" strokeWidth="1.2" />
+        <g stroke="#E4E5F2" strokeWidth="1" opacity="0.8">
+          <path d="M100 23v7M300 34v7M500 7v7M700 -1v7M900 1v7M1090 29v7" />
+        </g>
+        <g>
+          <circle cx="100" cy="31" r="3.5" fill="#96A3FF" /><circle cx="300" cy="41" r="3.5" fill="#FF78A2" />
+          <circle cx="500" cy="14" r="3.5" fill="#E4E5F2" /><circle cx="700" cy="6" r="3.5" fill="#96A3FF" />
+          <circle cx="900" cy="9" r="3.5" fill="#FF78A2" /><circle cx="1090" cy="36" r="3.5" fill="#E4E5F2" />
+        </g>
+      </svg>
+      <svg viewBox="0 0 40 40" width="34" height="34" style={{ position: 'absolute', top: 22, right: '42%', opacity: 0.38 }}>
+        <g stroke="#E4E5F2" strokeWidth="1.1" strokeLinecap="round"><path d="M20 3v34M3 20h34M8 8l24 24M32 8 8 32" /></g>
+        <circle cx="20" cy="20" r="2" fill="#96A3FF" />
+      </svg>
+      <svg viewBox="0 0 32 32" width="22" height="22" style={{ position: 'absolute', top: 27, right: 'calc(42% + 42px)', opacity: 0.48 }}>
+        <path d="m16 2 3.2 10.8L30 16l-10.8 3.2L16 30l-3.2-10.8L2 16l10.8-3.2Z" fill="#96A3FF" />
+      </svg>
+      <svg viewBox="0 0 40 40" width="26" height="26" style={{ position: 'absolute', top: '24%', right: 24, opacity: 0.23 }}>
+        <g stroke="#E4E5F2" strokeWidth="1" strokeLinecap="round"><path d="M20 5v30M5 20h30M9 9l22 22M31 9 9 31" /></g>
+      </svg>
+      <svg viewBox="0 0 32 32" width="20" height="20" style={{ position: 'absolute', bottom: '18%', left: 22, opacity: 0.33 }}>
+        <path d="m16 2 3.2 10.8L30 16l-10.8 3.2L16 30l-3.2-10.8L2 16l10.8-3.2Z" fill="#E4E5F2" />
+      </svg>
+    </div>
   )
 }
 
@@ -643,52 +680,45 @@ function LineasNegocio() {
   const [active, setActive] = useState<number | null>(null)
   const lines = [
     {
-      title: 'Desarrollo de software ágil y personalizado',
-      items: ['Aplicaciones web y móviles.', 'Integraciones tecnológicas adaptadas a cada entorno operativo.'],
       image: new URL('./imports/Desarrollode softwareAgil.png', import.meta.url).href,
       accent: C.blue,
     },
     {
-      title: 'Staff Augmentation',
-      items: ['Provisión de talento para proyectos puntuales.', 'Escalabilidad de equipos según las necesidades del proyecto.'],
       image: new URL('./imports/Staff.png', import.meta.url).href,
       accent: C.blue,
     },
     {
-      title: 'Soluciones Low-Cost',
-      items: ['Servicios accesibles para PYMES y startups.', 'Desarrollo optimizado para una inversión inicial controlada.'],
       image: new URL('./imports/Low-cost.png', import.meta.url).href,
       accent: C.pink,
     },
     {
-      title: 'Inteligencia Artificial y Ciencia de Datos',
-      items: ['Modelos predictivos y analíticos.', 'Automatización de procesos.'],
       image: new URL('./imports/CienciadeDatos.png', import.meta.url).href,
       accent: C.blue,
     },
     {
-      title: 'Asesoría en Apropiación Digital',
-      items: ['Capacitación en nuevas tecnologías.', 'Acompañamiento para la adopción de herramientas digitales.'],
       image: new URL('./imports/asesoria.png', import.meta.url).href,
       accent: C.pink,
     },
     {
-      title: 'Soporte gestionado 24/7 y alta confiabilidad',
-      items: [
-        'Monitoreo y soporte continuo para garantizar la operación de los servicios.',
-        'Atención 24/7 orientada a la continuidad, disponibilidad y confiabilidad tecnológica.',
-      ],
       image: new URL('./imports/soporte.png', import.meta.url).href,
       accent: C.blue,
     },
-  ].map((line, index) => ({ ...line, title: t(`business.lines.${index}.title`), items: list(`business.lines.${index}.items`) }))
+  ].map((line, index) => ({
+    ...line,
+    problem: t(`business.lines.${index}.problem`),
+    title: t(`business.lines.${index}.title`),
+    explanation: t(`business.lines.${index}.explanation`),
+    items: list(`business.lines.${index}.items`),
+    cta: t(`business.lines.${index}.cta`),
+  }))
+  const whatsappHref = (message: string) => `https://api.whatsapp.com/send/?phone=573118852679&text=${encodeURIComponent(message)}&type=phone_number&app_absent=0`
   return (
     <div style={{ padding: '48px 40px', maxWidth: '1080px', margin: '0 auto' }}>
       <h2 style={{ fontWeight: 300, fontSize: '36px', color: C.white, margin: '0 0 8px' }}>
         {t('business.title1')} <span style={{ color: C.pink, fontWeight: 700 }}>{t('business.title2')}</span>
       </h2>
-      <p style={{ fontSize: '15px', color: C.tertiary, opacity: 1, marginBottom: '36px' }}>
-        {t('common.selectLine')}
+      <p style={{ fontSize: '15px', color: C.secondary, margin: '0 0 24px', lineHeight: 1.7, maxWidth: '720px' }}>
+        {t('business.description')}
       </p>
       <DrakionTapFeature />
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '14px' }}>
@@ -696,31 +726,35 @@ function LineasNegocio() {
           const open = active === i
           const isPink = line.accent === C.pink
           return (
-            <div key={i} onClick={() => setActive(open ? null : i)}
-              style={{ background: open ? (isPink ? C.pinkGlass : C.blueGlass) : 'rgba(255,255,255,0.04)', border: `1px solid ${open ? (isPink ? C.pinkBorder : C.blueBorder) : C.border}`, borderRadius: '16px', padding: '26px', cursor: 'pointer', transition: 'all 0.28s', transform: open ? 'scale(1.02)' : 'none', boxShadow: open ? `0 14px 40px ${isPink ? 'rgba(255,0,79,0.16)' : 'rgba(42,62,244,0.16)'}` : 'none' }}>
-              <div style={{ marginBottom: '16px' }}>
-                <img src={line.image} alt={line.title} style={{ width: '120px', height: '120px', objectFit: 'contain', display: 'block' }} />
-              </div>
-              <div style={{ fontWeight: 700, fontSize: '15px', color: C.white, lineHeight: 1.35, marginBottom: open ? '14px' : '0' }}>
-                {line.title}
-              </div>
+            <article key={i} style={{ background: open ? (isPink ? C.pinkGlass : C.blueGlass) : 'rgba(255,255,255,0.04)', border: `1px solid ${open ? (isPink ? C.pinkBorder : C.blueBorder) : C.border}`, borderRadius: '16px', padding: '22px', transition: 'background 0.28s, border-color 0.28s, box-shadow 0.28s', boxShadow: open ? `0 14px 40px ${isPink ? 'rgba(255,0,79,0.16)' : 'rgba(42,62,244,0.16)'}` : 'none' }}>
+              <button type="button" onClick={() => setActive(open ? null : i)} aria-expanded={open}
+                style={{ width: '100%', background: 'transparent', border: 0, padding: 0, color: 'inherit', cursor: 'pointer', textAlign: 'left' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '16px' }}>
+                  <img src={line.image} alt="" aria-hidden="true" style={{ width: '76px', height: '76px', objectFit: 'contain', display: 'block', flexShrink: 0 }} />
+                  <div style={{ color: C.white, fontSize: '12px', fontWeight: 600, letterSpacing: '0.02em', lineHeight: 1.45 }}>{line.problem}</div>
+                </div>
+                <div style={{ fontWeight: 700, fontSize: '17px', color: C.white, lineHeight: 1.35 }}>{line.title}</div>
+                <p style={{ fontSize: '14px', color: C.secondary, lineHeight: 1.65, margin: '10px 0 0' }}>{line.explanation}</p>
+                <div style={{ marginTop: '15px', fontSize: '12px', color: C.white, opacity: 0.78, fontWeight: 500, display: 'flex', alignItems: 'center', gap: '5px' }}>
+                  {open ? t('common.close') : t('common.details')}
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true">
+                    <path d={open ? 'M6 9l6 6 6-6' : 'M9 18l6-6-6-6'} />
+                  </svg>
+                </div>
+              </button>
               {open && (
                 <div style={{ animation: 'fadeInUp 0.3s ease' }}>
                   <div style={{ width: '32px', height: '2px', background: line.accent, margin: '12px 0', borderRadius: '1px' }} />
-                  <ul style={{ margin: 0, paddingLeft: '18px' }}>
-                    {line.items.map((item, j) => (
-                      <li key={j} style={{ fontSize: '15px', color: C.secondary, lineHeight: 1.7, marginBottom: '4px' }}>{item}</li>
-                    ))}
+                  <ul style={{ margin: '0 0 18px', paddingLeft: '18px' }}>
+                    {line.items.map((item, j) => <li key={j} style={{ fontSize: '14px', color: C.secondary, lineHeight: 1.65, marginBottom: '5px' }}>{item}</li>)}
                   </ul>
+                  <a href={whatsappHref(line.cta)} target="_blank" rel="noopener noreferrer"
+                    style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: '42px', padding: '10px 14px', borderRadius: '9px', background: line.accent, color: C.white, fontSize: '13px', fontWeight: 700, textDecoration: 'none', lineHeight: 1.35 }}>
+                    {line.cta} <span aria-hidden="true" style={{ marginLeft: '8px' }}>↗</span>
+                  </a>
                 </div>
               )}
-              <div style={{ marginTop: '14px', fontSize: '12px', color: C.white, opacity: open ? 1 : 0.72, fontWeight: 500, display: 'flex', alignItems: 'center', gap: '4px' }}>
-                {open ? t('common.close') : t('common.details')}
-                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
-                  <path d={open ? 'M6 9l6 6 6-6' : 'M9 18l6-6-6-6'} />
-                </svg>
-              </div>
-            </div>
+            </article>
           )
         })}
       </div>
@@ -1090,6 +1124,7 @@ export default function App() {
   return (
     <div style={{ minHeight: '100vh', background: C.navy, color: C.white, position: 'relative' }}>
       <BgDecor />
+      <ChristmasDecor />
 
       {screen === 'cover' && (
         <CoverScreen onExplore={() => setScreen('menu')} />
