@@ -228,83 +228,40 @@
     "open": "Abrir {{label}}: {{value}} en una nueva pestaña"
   },
   "blugo": {
-    "eyebrow": "Innovación Drakion Tech",
-    "title": "BLU GO · Conecta con un solo toque",
-    "description": "BLU GO es una solución de REDHAT IT SOLUTIONS S.A.S. (Drakion Tech) que permite compartir información de contacto, presentar negocios y facilitar la interacción con clientes mediante tarjetas y elementos físicos con tecnología NFC y código QR.",
-    "purpose": "Su propósito es facilitar la conexión entre personas y empresas, proyectar una imagen profesional y permitir que los clientes accedan fácilmente a la información desde su celular.",
-    "steps": [
-      "Elemento físico NFC o QR",
-      "Acércalo al celular",
-      "Información siempre actualizada"
-    ],
-    "includes": "¿Qué incluye?",
-    "ideal": "Ideal para",
-    "value": "Propuesta de valor",
+    "eyebrow": "Nuevo · Drakion Tech",
+    "lead": "Tu información en el celular de tus clientes con un solo toque.",
     "plans": [
       {
-        "tier": "Plan básico",
         "name": "BLU GO Lite",
-        "price": "$119.900 COP",
-        "priceNote": "IVA incluido.",
-        "tagline": "Una alternativa sencilla para compartir información profesional.",
-        "items": [
-          "Tarjeta física con tecnología NFC.",
-          "Código QR como alternativa de acceso.",
-          "Una landing page personalizada.",
-          "Una pestaña con hasta 4 enlaces.",
-          "Acceso a la información desde el celular.",
-          "Gestión y actualización de la información por parte de Drakion Tech."
+        "tagline": "Tu contacto, en un toque.",
+        "highlights": [
+          "Tarjeta NFC + código QR",
+          "Página personal con tus enlaces",
+          "Nosotros la mantenemos actualizada"
         ],
-        "notes": [],
-        "idealFor": "Personas independientes, emprendedores y profesionales que necesitan compartir rápidamente sus datos de contacto y redes sociales.",
-        "valueProp": "Comparte tus datos de contacto con un solo toque, sin necesidad de entregar tarjetas tradicionales.",
+        "ideal": "Para independientes y emprendedores.",
         "cta": "Quiero BLU GO Lite"
       },
       {
-        "tier": "Plan personalizado",
         "name": "BLU GO Pro",
-        "price": "$299.900 COP",
-        "priceNote": "Anticipo del 50%: $149.950 COP.",
-        "tagline": "Una presentación digital adaptada a tu identidad profesional.",
-        "items": [
-          "Tarjeta física con tecnología NFC.",
-          "Código QR como alternativa de acceso.",
-          "Landing page personalizada.",
-          "Personalización de colores y tipografías.",
-          "Incorporación de redes sociales.",
-          "Fotografías y videos.",
-          "Portafolio de servicios o trabajos.",
-          "Datos y medios de contacto.",
-          "Gestión y actualización de la información por parte de Drakion Tech."
+        "tagline": "Tu marca personal, completa.",
+        "highlights": [
+          "Diseño con tus colores y estilo",
+          "Fotos, videos y portafolio",
+          "Redes y contacto en un solo lugar"
         ],
-        "notes": [
-          "Tiempo de entrega: 10 días hábiles después de recibir el anticipo y toda la información necesaria."
-        ],
-        "idealFor": "Profesionales, empresarios, emprendedores, asesores comerciales y personas que desean proyectar una imagen más completa y diferenciada.",
-        "valueProp": "Convierte tu tarjeta de presentación en un espacio digital que muestra quién eres, qué haces y cómo pueden contactarte.",
+        "ideal": "Para profesionales y empresarios.",
         "cta": "Quiero BLU GO Pro"
       },
       {
-        "tier": "Solución para negocios",
         "name": "BLU GO Business",
-        "price": "$650.000 COP",
-        "priceNote": "Incluye 5 acrílicos de 15 × 10 cm.",
-        "tagline": "Una solución digital para mejorar la experiencia de los clientes.",
-        "items": [
-          "5 acrílicos de 15 × 10 cm.",
-          "Tecnología NFC y acceso mediante QR.",
-          "Menú digital.",
-          "Resumen de pedido y carrito de compra.",
-          "Acceso a reseñas de Google.",
-          "Juegos de espera para entretener a los clientes.",
-          "Ruleta interactiva.",
-          "Gestión de la información mediante Google Sheets."
+        "tagline": "Tu menú, ahora interactivo.",
+        "highlights": [
+          "Acrílicos NFC + QR para tus mesas",
+          "Menú digital con carrito de pedido",
+          "Reseñas, juegos y ruleta para tus clientes"
         ],
-        "notes": [
-          "Actualizaciones: el negocio puede gestionar la información del menú mediante Google Sheets."
-        ],
-        "idealFor": "Restaurantes, cafeterías, panaderías y establecimientos gastronómicos que buscan facilitar la consulta de sus productos y mejorar la experiencia de sus clientes.",
-        "valueProp": "Transforma la experiencia de tus clientes con un menú digital interactivo que facilita la consulta, los pedidos y la interacción con tu negocio.",
+        "ideal": "Para restaurantes, cafeterías y panaderías.",
         "cta": "Quiero BLU GO Business"
       }
     ]
