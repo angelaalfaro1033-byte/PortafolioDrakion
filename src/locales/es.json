@@ -1,16 +1,312 @@
 {
-  "language": { "label": "Idioma", "es": "ES", "en": "EN" },
-  "navigation": { "back": "Volver al menú", "quienes": "¿Quiénes somos?", "como": "¿Cómo lo hacemos?", "modelo": "Nuestro modelo de servicio", "lineas": "Líneas de negocio", "experiencia": "Experiencia y alianzas", "clientes": "Clientes y alianzas", "gestion": "Gestión de proyectos", "tecnologias": "Tecnologías y herramientas", "contacto": "Contacto" },
-  "cover": { "eyebrow": "Portafolio de servicios", "title1": "Innovación", "title2": "Tecnológica", "lead": "Innovación tecnológica para el desarrollo de soluciones:", "description": "Desarrollo, consultoría, soporte y gestión eficiente.", "cta": "Explorar portafolio" },
-  "menu": { "title": "Explora el portafolio", "description": "Selecciona una sección para conocer más", "portfolio": "PORTAFOLIO", "quienes": "Identidad corporativa", "como": "Metodología y enfoque", "modelo": "Tres pilares estratégicos", "lineas": "6 líneas de servicio", "experiencia": "Industrias e impacto", "clientes": "14 clientes · 4 alianzas", "gestion": "Capacidades y ciclo", "tecnologias": "20+ herramientas", "contact": "Ibagué-Tolima · Colombia · contacto@drakiontech.com" },
-  "common": { "selectCard": "Selecciona una tarjeta para explorar", "selectLine": "Selecciona una línea para ver sus detalles", "close": "Cerrar", "details": "Ver detalles", "all": "Todas", "clients": "Clientes", "partnerships": "Alianzas", "activeClients": "Clientes activos", "strategicPartnerships": "Alianzas estratégicas" },
-  "about": { "title1": "¿Quiénes", "title2": "somos?", "vision": { "title": "Visión", "preview": "Ser el aliado tecnológico que convierte oportunidades en crecimiento", "content": "Para el año **2031** ser el **aliado tecnológico** que ayuda a las empresas a descubrir y aprovechar el valor que aún no están viendo y convertirlo en **oportunidades de crecimiento.**" }, "mission": { "title": "Misión", "preview": "Detectar oportunidades y convertirlas en ventaja competitiva", "content": "Detectar oportunidades, costos invisibles y posibilidades de mejora en las empresas, para convertirlas en soluciones que generen **valor, productividad y crecimiento**, transformándolas en ventaja competitiva." }, "values": { "title": "Valores corporativos", "preview": "Innovación · Cercanía · Excelencia · Integridad", "content": "Innovación continua, cercanía, excelencia técnica, integridad y compromiso con los resultados. La tecnología es el medio y las personas orientan cada desarrollo." }, "statement": "Drakion Tech desarrolla soluciones digitales que transforman ideas en capacidades alineadas con las necesidades de negocio." },
-  "how": { "title1": "¿Cómo lo", "title2": "hacemos?", "description": "Desarrollamos soluciones de software personalizadas mediante metodologías ágiles e innovación tecnológica. El trabajo integra talento y experiencia para construir desarrollos escalables, con calidad y adaptados a distintos entornos operativos. El enfoque cercano y el uso de herramientas digitales permiten incorporar procesos eficientes y sostenibles a nivel nacional e internacional.", "capabilities": ["Optimización de procesos", "Escalabilidad y flexibilidad", "Seguridad de la información", "Desarrollo de aplicaciones web y móviles", "Acceso y disponibilidad", "Experiencia de usuario", "Funciones interactivas", "Investigación de nuevas tecnologías y metodologías"] },
-  "model": { "title1": "Modelo de", "title2": "negocio", "description": "El modelo de servicio se estructura en tres pilares fundamentales.", "pillars": [{ "title": "Exploración de tecnologías emergentes", "description": "Investigamos y adoptamos tendencias tecnológicas para incorporar alternativas pertinentes en el desarrollo de soluciones." }, { "title": "Optimización de metodologías de desarrollo", "description": "Aplicamos marcos ágiles y buenas prácticas de ingeniería de software para integrar calidad, velocidad y eficiencia en cada proyecto." }, { "title": "Innovación continua", "description": "Mantenemos una cultura de mejora permanente que incorpora nuevas ideas, herramientas y metodologías en la evolución de los desarrollos." }] },
-  "business": { "title1": "Soluciones para", "title2": "tu empresa", "description": "Cada desafío empresarial puede convertirse en una oportunidad de mejora. Cuéntanos qué está pasando y te ayudamos a encontrar el camino.", "lines": [{ "problem": "¿Tus herramientas ya no se ajustan a la forma en que trabaja tu empresa?", "title": "Desarrollo de software a la medida", "explanation": "Creamos aplicaciones y sistemas que se adaptan a tus procesos, para que tu equipo tenga herramientas útiles hoy y preparadas para evolucionar junto con el negocio.", "items": ["Controla inventarios y ventas.", "Organiza clientes y operaciones.", "Desarrolla una idea propia."], "cta": "Quiero una solución a mi medida" }, { "problem": "¿Tu equipo necesita apoyo para sacar adelante sus proyectos?", "title": "Staff Augmentation", "explanation": "Sumamos talento tecnológico especializado para ampliar la capacidad de tu equipo según las necesidades de cada proyecto.", "items": ["Incorpora profesionales para desarrollar aplicaciones.", "Refuerza equipos con alta carga de trabajo.", "Suma experiencia para proyectos específicos."], "cta": "Quiero fortalecer mi equipo" }, { "problem": "¿Quieres dejar atrás procesos manuales sin hacer una gran inversión?", "title": "Soluciones Low-Cost", "explanation": "Digitalizamos tareas con soluciones prácticas y accesibles, aprovechando herramientas existentes cuando el proyecto lo permite.", "items": ["Reduce la dependencia de Excel.", "Reúne información en un solo lugar.", "Organiza las actividades del negocio."], "cta": "Quiero digitalizar mi empresa" }, { "problem": "¿Tu equipo pierde tiempo en tareas repetitivas o en atender consultas?", "title": "Inteligencia artificial y automatización", "explanation": "Automatizamos actividades repetitivas para que tu equipo pueda dedicar más tiempo a atender clientes, generar ventas y hacer crecer la empresa.", "items": ["Prepara cotizaciones con menos trabajo manual.", "Responde consultas y da seguimiento a clientes.", "Organiza y procesa información automáticamente."], "cta": "Quiero recuperar el tiempo de mi equipo" }, { "problem": "¿Tus proyectos se retrasan o no avanzan como esperabas?", "title": "Gestión de proyectos", "explanation": "Te ayudamos a organizar y supervisar el trabajo para que tengas claridad sobre las prioridades, los avances y los riesgos.", "items": ["Ordena actividades y prioridades.", "Haz seguimiento a avances y entregas.", "Detecta riesgos antes de que se conviertan en problemas."], "cta": "Quiero tener más control de mis proyectos" }, { "problem": "¿Las fallas tecnológicas interrumpen el trabajo de tu empresa?", "title": "Soporte y mantenimiento tecnológico", "explanation": "Ayudamos a mantener tus sistemas en funcionamiento, resolver problemas y reducir interrupciones que afectan las actividades del negocio.", "items": ["Resuelve problemas tecnológicos.", "Realiza mantenimiento preventivo.", "Identifica fallas que pueden afectar la operación."], "cta": "Quiero proteger mi operación" }] },
-  "tap": { "eyebrow": "Innovación Drakion Tech", "title": "Drakion Tap · Cambia tus datos. No tu tarjeta.", "description": "Una tarjeta de presentación inteligente para compartir tu información al acercarla al teléfono y actualizarla cuando la necesites, sin volver a imprimir.", "steps": ["Tu tarjeta física", "Acércala al teléfono", "Información actualizable"] },
-  "experience": { "title1": "Experiencia", "title2": "y alianzas", "description1": "Desarrollamos soluciones con tecnología para industrias como seguros, agro, hidrocarburos, tecnología, salud, educación, retail y servicios financieros. Esta experiencia aporta conocimiento sobre las particularidades de cada sector.", "description2": "El enfoque combina cercanía, entendimiento del entorno y el uso de herramientas digitales para desarrollar soluciones eficientes y sostenibles a nivel nacional e internacional.", "industriesTitle": "Industrias con experiencia", "industries": ["Seguros", "Agro", "Hidrocarburos", "Tecnología", "Salud", "Educación", "Retail", "Servicios financieros"] },
-  "projects": { "title1": "Capacidades de una", "title2": "Gestión de Proyectos Efectiva", "description": "La gestión de proyectos, respaldada por gestores capacitados, incorpora capacidades clave en el desarrollo de soluciones tecnológicas:", "benefits": ["Gestión de riesgos y costos", "Transparencia en la gestión", "Calidad y cumplimiento de plazos", "Ciclo de vida de un proyecto de desarrollo web"] },
-  "technology": { "title1": "Tecnologías", "title2": "y herramientas", "description": "El portafolio de herramientas y plataformas permite integrar tecnologías para el desarrollo de soluciones. Su uso incorpora innovación y agilidad como capacidades del proceso tecnológico.", "groups": ["IA y datos", "Infraestructura y nube", "Backend y lenguajes", "Frontend y móvil"] },
-  "contact": { "title": "Conectemos", "description": "Estamos disponibles para conversar sobre iniciativas tecnológicas y necesidades de desarrollo.", "phone": "Teléfono", "email": "Correo electrónico", "location": "Ubicación", "website": "Sitio web", "locationValue": "Ibagué-Tolima, Colombia", "open": "Abrir {{label}}: {{value}} en una nueva pestaña" }
+  "language": {
+    "label": "Idioma",
+    "es": "ES",
+    "en": "EN"
+  },
+  "navigation": {
+    "back": "Volver al menú",
+    "quienes": "¿Quiénes somos?",
+    "como": "¿Cómo lo hacemos?",
+    "modelo": "Nuestro modelo de servicio",
+    "lineas": "Líneas de negocio",
+    "experiencia": "Experiencia y alianzas",
+    "clientes": "Clientes y alianzas",
+    "gestion": "Gestión de proyectos",
+    "tecnologias": "Tecnologías y herramientas",
+    "contacto": "Contacto"
+  },
+  "cover": {
+    "eyebrow": "Portafolio de servicios",
+    "title1": "Innovación",
+    "title2": "Tecnológica",
+    "lead": "Innovación tecnológica para el desarrollo de soluciones:",
+    "description": "Desarrollo, consultoría, soporte y gestión eficiente.",
+    "cta": "Explorar portafolio"
+  },
+  "menu": {
+    "title": "Explora el portafolio",
+    "description": "Selecciona una sección para conocer más",
+    "portfolio": "PORTAFOLIO",
+    "quienes": "Identidad corporativa",
+    "como": "Metodología y enfoque",
+    "modelo": "Tres pilares estratégicos",
+    "lineas": "6 líneas de servicio + BLU GO",
+    "experiencia": "Industrias e impacto",
+    "clientes": "14 clientes · 4 alianzas",
+    "gestion": "Capacidades y ciclo",
+    "tecnologias": "20+ herramientas",
+    "contact": "Ibagué-Tolima · Colombia · contacto@drakiontech.com"
+  },
+  "common": {
+    "selectCard": "Selecciona una tarjeta para explorar",
+    "selectLine": "Selecciona una línea para ver sus detalles",
+    "close": "Cerrar",
+    "details": "Ver detalles",
+    "all": "Todas",
+    "clients": "Clientes",
+    "partnerships": "Alianzas",
+    "activeClients": "Clientes activos",
+    "strategicPartnerships": "Alianzas estratégicas",
+    "previousSection": "Sección anterior",
+    "nextSection": "Siguiente sección"
+  },
+  "about": {
+    "title1": "¿Quiénes",
+    "title2": "somos?",
+    "vision": {
+      "title": "Visión",
+      "preview": "Ser el aliado tecnológico que convierte oportunidades en crecimiento",
+      "content": "Para el año **2031** ser el **aliado tecnológico** que ayuda a las empresas a descubrir y aprovechar el valor que aún no están viendo y convertirlo en **oportunidades de crecimiento.**"
+    },
+    "mission": {
+      "title": "Misión",
+      "preview": "Detectar oportunidades y convertirlas en ventaja competitiva",
+      "content": "Detectar oportunidades, costos invisibles y posibilidades de mejora en las empresas, para convertirlas en soluciones que generen **valor, productividad y crecimiento**, transformándolas en ventaja competitiva."
+    },
+    "values": {
+      "title": "Valores corporativos",
+      "preview": "Innovación · Cercanía · Excelencia · Integridad",
+      "content": "Innovación continua, cercanía, excelencia técnica, integridad y compromiso con los resultados. La tecnología es el medio y las personas orientan cada desarrollo."
+    },
+    "statement": "Drakion Tech desarrolla soluciones digitales que transforman ideas en capacidades alineadas con las necesidades de negocio."
+  },
+  "how": {
+    "title1": "¿Cómo lo",
+    "title2": "hacemos?",
+    "description": "Desarrollamos soluciones de software personalizadas mediante metodologías ágiles e innovación tecnológica. El trabajo integra talento y experiencia para construir desarrollos escalables, con calidad y adaptados a distintos entornos operativos. El enfoque cercano y el uso de herramientas digitales permiten incorporar procesos eficientes y sostenibles a nivel nacional e internacional.",
+    "capabilities": [
+      "Optimización de procesos",
+      "Escalabilidad y flexibilidad",
+      "Seguridad de la información",
+      "Desarrollo de aplicaciones web y móviles",
+      "Acceso y disponibilidad",
+      "Experiencia de usuario",
+      "Funciones interactivas",
+      "Investigación de nuevas tecnologías y metodologías"
+    ]
+  },
+  "model": {
+    "title1": "Modelo de",
+    "title2": "negocio",
+    "description": "El modelo de servicio se estructura en tres pilares fundamentales.",
+    "pillars": [
+      {
+        "title": "Exploración de tecnologías emergentes",
+        "description": "Investigamos y adoptamos tendencias tecnológicas para incorporar alternativas pertinentes en el desarrollo de soluciones."
+      },
+      {
+        "title": "Optimización de metodologías de desarrollo",
+        "description": "Aplicamos marcos ágiles y buenas prácticas de ingeniería de software para integrar calidad, velocidad y eficiencia en cada proyecto."
+      },
+      {
+        "title": "Innovación continua",
+        "description": "Mantenemos una cultura de mejora permanente que incorpora nuevas ideas, herramientas y metodologías en la evolución de los desarrollos."
+      }
+    ]
+  },
+  "business": {
+    "title1": "Soluciones para",
+    "title2": "tu empresa",
+    "description": "Cada desafío empresarial puede convertirse en una oportunidad de mejora. Cuéntanos qué está pasando y te ayudamos a encontrar el camino.",
+    "lines": [
+      {
+        "problem": "¿Tus herramientas ya no se ajustan a la forma en que trabaja tu empresa?",
+        "title": "Desarrollo de software a la medida",
+        "explanation": "Creamos aplicaciones y sistemas que se adaptan a tus procesos, para que tu equipo tenga herramientas útiles hoy y preparadas para evolucionar junto con el negocio.",
+        "items": [
+          "Controla inventarios y ventas.",
+          "Organiza clientes y operaciones.",
+          "Desarrolla una idea propia."
+        ],
+        "cta": "Quiero una solución a mi medida"
+      },
+      {
+        "problem": "¿Tu equipo necesita apoyo para sacar adelante sus proyectos?",
+        "title": "Staff Augmentation",
+        "explanation": "Sumamos talento tecnológico especializado para ampliar la capacidad de tu equipo según las necesidades de cada proyecto.",
+        "items": [
+          "Incorpora profesionales para desarrollar aplicaciones.",
+          "Refuerza equipos con alta carga de trabajo.",
+          "Suma experiencia para proyectos específicos."
+        ],
+        "cta": "Quiero fortalecer mi equipo"
+      },
+      {
+        "problem": "¿Quieres dejar atrás procesos manuales sin hacer una gran inversión?",
+        "title": "Soluciones Low-Cost",
+        "explanation": "Digitalizamos tareas con soluciones prácticas y accesibles, aprovechando herramientas existentes cuando el proyecto lo permite.",
+        "items": [
+          "Reduce la dependencia de Excel.",
+          "Reúne información en un solo lugar.",
+          "Organiza las actividades del negocio."
+        ],
+        "cta": "Quiero digitalizar mi empresa"
+      },
+      {
+        "problem": "¿Tu equipo pierde tiempo en tareas repetitivas o en atender consultas?",
+        "title": "Inteligencia artificial y automatización",
+        "explanation": "Automatizamos actividades repetitivas para que tu equipo pueda dedicar más tiempo a atender clientes, generar ventas y hacer crecer la empresa.",
+        "items": [
+          "Prepara cotizaciones con menos trabajo manual.",
+          "Responde consultas y da seguimiento a clientes.",
+          "Organiza y procesa información automáticamente."
+        ],
+        "cta": "Quiero recuperar el tiempo de mi equipo"
+      },
+      {
+        "problem": "¿Tus proyectos se retrasan o no avanzan como esperabas?",
+        "title": "Gestión de proyectos",
+        "explanation": "Te ayudamos a organizar y supervisar el trabajo para que tengas claridad sobre las prioridades, los avances y los riesgos.",
+        "items": [
+          "Ordena actividades y prioridades.",
+          "Haz seguimiento a avances y entregas.",
+          "Detecta riesgos antes de que se conviertan en problemas."
+        ],
+        "cta": "Quiero tener más control de mis proyectos"
+      },
+      {
+        "problem": "¿Las fallas tecnológicas interrumpen el trabajo de tu empresa?",
+        "title": "Soporte y mantenimiento tecnológico",
+        "explanation": "Ayudamos a mantener tus sistemas en funcionamiento, resolver problemas y reducir interrupciones que afectan las actividades del negocio.",
+        "items": [
+          "Resuelve problemas tecnológicos.",
+          "Realiza mantenimiento preventivo.",
+          "Identifica fallas que pueden afectar la operación."
+        ],
+        "cta": "Quiero proteger mi operación"
+      }
+    ]
+  },
+  "experience": {
+    "title1": "Experiencia",
+    "title2": "y alianzas",
+    "description1": "Desarrollamos soluciones con tecnología para industrias como seguros, agro, hidrocarburos, tecnología, salud, educación, retail y servicios financieros. Esta experiencia aporta conocimiento sobre las particularidades de cada sector.",
+    "description2": "El enfoque combina cercanía, entendimiento del entorno y el uso de herramientas digitales para desarrollar soluciones eficientes y sostenibles a nivel nacional e internacional.",
+    "industriesTitle": "Industrias con experiencia",
+    "industries": [
+      "Seguros",
+      "Agro",
+      "Hidrocarburos",
+      "Tecnología",
+      "Salud",
+      "Educación",
+      "Retail",
+      "Servicios financieros"
+    ]
+  },
+  "projects": {
+    "title1": "Capacidades de una",
+    "title2": "Gestión de Proyectos Efectiva",
+    "description": "La gestión de proyectos, respaldada por gestores capacitados, incorpora capacidades clave en el desarrollo de soluciones tecnológicas:",
+    "benefits": [
+      "Gestión de riesgos y costos",
+      "Transparencia en la gestión",
+      "Calidad y cumplimiento de plazos",
+      "Ciclo de vida de un proyecto de desarrollo web"
+    ]
+  },
+  "technology": {
+    "title1": "Tecnologías",
+    "title2": "y herramientas",
+    "description": "El portafolio de herramientas y plataformas permite integrar tecnologías para el desarrollo de soluciones. Su uso incorpora innovación y agilidad como capacidades del proceso tecnológico.",
+    "groups": [
+      "IA y datos",
+      "Infraestructura y nube",
+      "Backend y lenguajes",
+      "Frontend y móvil"
+    ]
+  },
+  "contact": {
+    "title": "Conectemos",
+    "description": "Estamos disponibles para conversar sobre iniciativas tecnológicas y necesidades de desarrollo.",
+    "phone": "Teléfono",
+    "email": "Correo electrónico",
+    "location": "Ubicación",
+    "website": "Sitio web",
+    "locationValue": "Ibagué-Tolima, Colombia",
+    "open": "Abrir {{label}}: {{value}} en una nueva pestaña"
+  },
+  "blugo": {
+    "eyebrow": "Innovación Drakion Tech",
+    "title": "BLU GO · Conecta con un solo toque",
+    "description": "BLU GO es una solución de REDHAT IT SOLUTIONS S.A.S. (Drakion Tech) que permite compartir información de contacto, presentar negocios y facilitar la interacción con clientes mediante tarjetas y elementos físicos con tecnología NFC y código QR.",
+    "purpose": "Su propósito es facilitar la conexión entre personas y empresas, proyectar una imagen profesional y permitir que los clientes accedan fácilmente a la información desde su celular.",
+    "steps": [
+      "Elemento físico NFC o QR",
+      "Acércalo al celular",
+      "Información siempre actualizada"
+    ],
+    "includes": "¿Qué incluye?",
+    "ideal": "Ideal para",
+    "value": "Propuesta de valor",
+    "plans": [
+      {
+        "tier": "Plan básico",
+        "name": "BLU GO Lite",
+        "price": "$119.900 COP",
+        "priceNote": "IVA incluido.",
+        "tagline": "Una alternativa sencilla para compartir información profesional.",
+        "items": [
+          "Tarjeta física con tecnología NFC.",
+          "Código QR como alternativa de acceso.",
+          "Una landing page personalizada.",
+          "Una pestaña con hasta 4 enlaces.",
+          "Acceso a la información desde el celular.",
+          "Gestión y actualización de la información por parte de Drakion Tech."
+        ],
+        "notes": [],
+        "idealFor": "Personas independientes, emprendedores y profesionales que necesitan compartir rápidamente sus datos de contacto y redes sociales.",
+        "valueProp": "Comparte tus datos de contacto con un solo toque, sin necesidad de entregar tarjetas tradicionales.",
+        "cta": "Quiero BLU GO Lite"
+      },
+      {
+        "tier": "Plan personalizado",
+        "name": "BLU GO Pro",
+        "price": "$299.900 COP",
+        "priceNote": "Anticipo del 50%: $149.950 COP.",
+        "tagline": "Una presentación digital adaptada a tu identidad profesional.",
+        "items": [
+          "Tarjeta física con tecnología NFC.",
+          "Código QR como alternativa de acceso.",
+          "Landing page personalizada.",
+          "Personalización de colores y tipografías.",
+          "Incorporación de redes sociales.",
+          "Fotografías y videos.",
+          "Portafolio de servicios o trabajos.",
+          "Datos y medios de contacto.",
+          "Gestión y actualización de la información por parte de Drakion Tech."
+        ],
+        "notes": [
+          "Tiempo de entrega: 10 días hábiles después de recibir el anticipo y toda la información necesaria."
+        ],
+        "idealFor": "Profesionales, empresarios, emprendedores, asesores comerciales y personas que desean proyectar una imagen más completa y diferenciada.",
+        "valueProp": "Convierte tu tarjeta de presentación en un espacio digital que muestra quién eres, qué haces y cómo pueden contactarte.",
+        "cta": "Quiero BLU GO Pro"
+      },
+      {
+        "tier": "Solución para negocios",
+        "name": "BLU GO Business",
+        "price": "$650.000 COP",
+        "priceNote": "Incluye 5 acrílicos de 15 × 10 cm.",
+        "tagline": "Una solución digital para mejorar la experiencia de los clientes.",
+        "items": [
+          "5 acrílicos de 15 × 10 cm.",
+          "Tecnología NFC y acceso mediante QR.",
+          "Menú digital.",
+          "Resumen de pedido y carrito de compra.",
+          "Acceso a reseñas de Google.",
+          "Juegos de espera para entretener a los clientes.",
+          "Ruleta interactiva.",
+          "Gestión de la información mediante Google Sheets."
+        ],
+        "notes": [
+          "Actualizaciones: el negocio puede gestionar la información del menú mediante Google Sheets."
+        ],
+        "idealFor": "Restaurantes, cafeterías, panaderías y establecimientos gastronómicos que buscan facilitar la consulta de sus productos y mejorar la experiencia de sus clientes.",
+        "valueProp": "Transforma la experiencia de tus clientes con un menú digital interactivo que facilita la consulta, los pedidos y la interacción con tu negocio.",
+        "cta": "Quiero BLU GO Business"
+      }
+    ]
+  }
 }
