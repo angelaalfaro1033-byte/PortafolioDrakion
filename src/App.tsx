@@ -640,116 +640,112 @@ function ModeloServicio() {
 // ─────────────────────────────────────────────
 // SECTION: Líneas de negocio
 // ─────────────────────────────────────────────
-function BluGoIllustration({ index }: { index: number }) {
-  const s = { fill: 'none', stroke: 'currentColor', strokeWidth: 1.6, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const }
-  if (index === 0) {
+function BluGoVisual({ index, accent }: { index: number; accent: string }) {
+  const waves = (
+    <div aria-hidden="true" style={{ position: 'absolute', right: '-6px', top: '50%', width: 0, height: 0 }}>
+      {[0, 1, 2].map((w) => (
+        <span key={w} style={{ position: 'absolute', left: '-40px', top: '-40px', width: '80px', height: '80px', borderRadius: '50%', border: `2px solid ${accent}`, animation: `bluGoPulse 2.4s ease-out ${w * 0.8}s infinite`, opacity: 0 }} />
+      ))}
+    </div>
+  )
+  if (index === 2) {
     return (
-      <svg width="56" height="56" viewBox="0 0 48 48" aria-hidden="true">
-        <rect x="6" y="12" width="30" height="20" rx="3" {...s} />
-        <path d="M11 19h10M11 24h14" {...s} />
-        <path d="M39 17c2 2 2 8 0 10M42 14c3.5 3.5 3.5 12.5 0 16" {...s} />
-      </svg>
+      <div style={{ position: 'relative', width: '150px', height: '200px', animation: 'floatY 5s ease-in-out infinite' }}>
+        <div style={{ position: 'absolute', inset: '0 0 22px', borderRadius: '14px', background: 'linear-gradient(160deg, rgba(255,255,255,0.22), rgba(255,255,255,0.04))', border: '1px solid rgba(255,255,255,0.35)', backdropFilter: 'blur(6px)', boxShadow: `0 24px 60px ${accent}55`, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '12px' }}>
+          <svg width="64" height="64" viewBox="0 0 21 21" aria-hidden="true" style={{ opacity: 0.92 }}>
+            {[[0, 0], [14, 0], [0, 14]].map(([x, y]) => (
+              <g key={`${x}-${y}`} fill={C.white}><path d={`M${x} ${y}h7v7h-7zM${x + 1} ${y + 1}v5h5v-5z`} fillRule="evenodd" /><rect x={x + 2} y={y + 2} width="3" height="3" /></g>
+            ))}
+            {[[9, 1], [10, 3], [8, 5], [9, 8], [11, 9], [1, 9], [3, 10], [5, 9], [14, 9], [17, 10], [19, 8], [9, 11], [12, 12], [15, 13], [18, 14], [9, 15], [11, 17], [14, 16], [16, 18], [19, 19], [12, 19], [10, 13]].map(([x, y]) => (
+              <rect key={`${x}-${y}`} x={x} y={y} width="1.6" height="1.6" fill={C.white} />
+            ))}
+          </svg>
+          <div style={{ color: C.white, fontSize: '13px', fontWeight: 800, letterSpacing: '0.14em' }}>BLU GO</div>
+        </div>
+        <div style={{ position: 'absolute', bottom: 0, left: '15px', right: '15px', height: '22px', borderRadius: '0 0 10px 10px', background: 'linear-gradient(180deg, rgba(255,255,255,0.18), rgba(255,255,255,0.05))' }} />
+        {waves}
+      </div>
     )
   }
-  if (index === 1) {
-    return (
-      <svg width="56" height="56" viewBox="0 0 48 48" aria-hidden="true">
-        <rect x="6" y="12" width="30" height="20" rx="3" {...s} />
-        <circle cx="15" cy="20" r="3" {...s} />
-        <path d="M10 28c1-3 3-4 5-4s4 1 5 4M24 18h8M24 22h8M24 26h5" {...s} />
-        <path d="M39 17c2 2 2 8 0 10M42 14c3.5 3.5 3.5 12.5 0 16" {...s} />
-      </svg>
-    )
-  }
+  const pro = index === 1
   return (
-    <svg width="56" height="56" viewBox="0 0 48 48" aria-hidden="true">
-      <path d="M14 6h20v30H14z" {...s} />
-      <path d="M10 42h28M18 36l-3 6M30 36l3 6" {...s} />
-      <rect x="18" y="12" width="5" height="5" {...s} />
-      <rect x="25" y="12" width="5" height="5" {...s} />
-      <rect x="18" y="19" width="5" height="5" {...s} />
-      <path d="M25 19h5v5M18 29h12" {...s} />
-    </svg>
+    <div style={{ position: 'relative', width: '250px', height: '156px', animation: 'floatY 5s ease-in-out infinite' }}>
+      <div style={{ position: 'absolute', inset: 0, borderRadius: '16px', overflow: 'hidden', background: pro ? `linear-gradient(135deg, ${C.pink}, #7a0d3d 55%, ${C.navy})` : `linear-gradient(135deg, ${C.blue}, #1b2a9e 55%, ${C.navy})`, border: '1px solid rgba(255,255,255,0.25)', boxShadow: `0 24px 60px ${accent}55`, transform: 'rotate(-6deg)', padding: '18px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}>
+        <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(110deg, transparent 35%, rgba(255,255,255,0.22) 50%, transparent 65%)', animation: 'shimmer 3.5s ease-in-out infinite' }} />
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+          <span style={{ color: C.white, fontSize: '15px', fontWeight: 800, letterSpacing: '0.16em' }}>BLU GO</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke={C.white} strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M8 8c2 2 2 6 0 8M12 5c3.5 3.5 3.5 10.5 0 14M16 2c5 5 5 15 0 20" /></svg>
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+          {pro && <div style={{ width: '34px', height: '34px', borderRadius: '50%', background: 'rgba(255,255,255,0.85)' }} />}
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+            <div style={{ width: '96px', height: '7px', borderRadius: '4px', background: 'rgba(255,255,255,0.85)' }} />
+            <div style={{ width: '64px', height: '7px', borderRadius: '4px', background: 'rgba(255,255,255,0.45)' }} />
+          </div>
+        </div>
+      </div>
+      {waves}
+    </div>
   )
 }
 
 function BluGoFeature({ whatsappHref }: { whatsappHref: (message: string) => string }) {
   const { t, list } = useI18n()
-  const accents = [C.blue, C.pink, C.blue]
+  const [active, setActive] = useState(1)
+  const accents = [C.blue, C.pink, '#7B61FF']
   const plans = accents.map((accent, index) => ({
     accent,
-    tier: t(`blugo.plans.${index}.tier`),
     name: t(`blugo.plans.${index}.name`),
-    price: t(`blugo.plans.${index}.price`),
-    priceNote: t(`blugo.plans.${index}.priceNote`),
     tagline: t(`blugo.plans.${index}.tagline`),
-    items: list(`blugo.plans.${index}.items`),
-    notes: list(`blugo.plans.${index}.notes`),
-    idealFor: t(`blugo.plans.${index}.idealFor`),
-    valueProp: t(`blugo.plans.${index}.valueProp`),
+    highlights: list(`blugo.plans.${index}.highlights`),
+    ideal: t(`blugo.plans.${index}.ideal`),
     cta: t(`blugo.plans.${index}.cta`),
   }))
-  const steps = list('blugo.steps')
-  const label: React.CSSProperties = { color: C.white, fontSize: '12px', fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', margin: '0 0 6px' }
+  const plan = plans[active]
 
   return (
-    <section aria-label="BLU GO" style={{ marginTop: '30px', marginBottom: '34px', background: 'rgba(42,62,244,0.07)', border: `1px solid ${C.blueBorder}`, borderRadius: '16px', padding: '26px', overflow: 'hidden', position: 'relative' }}>
-      <div style={{ position: 'absolute', width: '190px', height: '190px', borderRadius: '50%', background: 'rgba(255,0,79,0.06)', right: '-80px', top: '-85px', pointerEvents: 'none' }} />
-      <div style={{ position: 'relative' }}>
-        <div style={{ color: C.pink, fontSize: '11px', fontWeight: 700, letterSpacing: '0.16em', textTransform: 'uppercase', marginBottom: '8px' }}>{t('blugo.eyebrow')}</div>
-        <h3 style={{ color: C.white, fontWeight: 700, fontSize: '24px', lineHeight: 1.2, margin: '0 0 10px' }}>{t('blugo.title')}</h3>
-        <p style={{ color: C.secondary, fontSize: '14px', lineHeight: 1.7, margin: '0 0 6px', maxWidth: '820px' }}>{t('blugo.description')}</p>
-        <p style={{ color: C.secondary, fontSize: '14px', lineHeight: 1.7, margin: '0 0 18px', maxWidth: '820px' }}>{t('blugo.purpose')}</p>
+    <section aria-label="BLU GO" style={{ position: 'relative', overflow: 'hidden', margin: '30px 0 34px', borderRadius: '20px', padding: '30px', background: `radial-gradient(circle at 85% 20%, ${plan.accent}2e, transparent 45%), linear-gradient(135deg, rgba(13,36,96,0.95), rgba(7,25,71,0.95))`, border: '1px solid rgba(255,255,255,0.12)', boxShadow: '0 30px 80px rgba(0,0,0,0.35)', transition: 'background 0.5s ease' }}>
+      <style>{`@keyframes bluGoPulse { 0% { transform: scale(0.4); opacity: 0.8 } 100% { transform: scale(1.6); opacity: 0 } }`}</style>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '30px', alignItems: 'center', position: 'relative' }}>
+        <div style={{ flex: '1 1 380px', minWidth: 'min(100%, 280px)' }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: C.white, fontSize: '11px', fontWeight: 700, letterSpacing: '0.16em', textTransform: 'uppercase', border: '1px solid rgba(255,255,255,0.18)', borderRadius: '20px', padding: '5px 12px', marginBottom: '14px' }}>
+            <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: C.pink, boxShadow: `0 0 10px ${C.pink}` }} />
+            {t('blugo.eyebrow')}
+          </div>
+          <h3 style={{ color: C.white, fontSize: '34px', fontWeight: 800, letterSpacing: '0.04em', lineHeight: 1.1, margin: '0 0 8px' }}>BLU GO</h3>
+          <p style={{ color: C.secondary, fontSize: '16px', lineHeight: 1.55, margin: '0 0 22px', maxWidth: '440px' }}>{t('blugo.lead')}</p>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px', marginBottom: '22px' }}>
-          {steps.map((step, index) => (
-            <React.Fragment key={step}>
-              <span style={{ fontSize: '12px', color: C.white, background: index === 1 ? C.pinkGlass : C.blueGlass, border: `1px solid ${index === 1 ? C.pinkBorder : C.blueBorder}`, borderRadius: '20px', padding: '6px 12px' }}>{step}</span>
-              {index < steps.length - 1 && <span aria-hidden="true" style={{ color: C.lavender, opacity: 0.55 }}>→</span>}
-            </React.Fragment>
-          ))}
+          <div role="tablist" aria-label="BLU GO" style={{ display: 'inline-flex', flexWrap: 'wrap', gap: '4px', padding: '4px', borderRadius: '12px', background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)', marginBottom: '22px' }}>
+            {plans.map((p, i) => (
+              <button key={p.name} type="button" role="tab" aria-selected={active === i} onClick={() => setActive(i)}
+                style={{ border: 0, cursor: 'pointer', borderRadius: '9px', padding: '9px 16px', fontSize: '13px', fontWeight: 700, color: C.white, background: active === i ? p.accent : 'transparent', boxShadow: active === i ? `0 8px 22px ${p.accent}66` : 'none', transition: 'all 0.25s ease' }}>
+                {p.name.replace('BLU GO ', '')}
+              </button>
+            ))}
+          </div>
+
+          <div key={active} style={{ animation: 'fadeInUp 0.4s ease' }}>
+            <div style={{ color: C.white, fontSize: '21px', fontWeight: 700, margin: '0 0 14px' }}>{plan.tagline}</div>
+            <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 16px', display: 'flex', flexDirection: 'column', gap: '9px' }}>
+              {plan.highlights.map((h) => (
+                <li key={h} style={{ display: 'flex', alignItems: 'center', gap: '10px', color: C.secondary, fontSize: '14px' }}>
+                  <span aria-hidden="true" style={{ width: '20px', height: '20px', borderRadius: '50%', background: `${plan.accent}33`, color: C.white, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '11px', flexShrink: 0 }}>✓</span>
+                  {h}
+                </li>
+              ))}
+            </ul>
+            <div style={{ color: C.tertiary, fontSize: '13px', margin: '0 0 20px' }}>{plan.ideal}</div>
+            <a href={whatsappHref(plan.cta)} target="_blank" rel="noopener noreferrer"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', minHeight: '44px', padding: '11px 20px', borderRadius: '11px', background: plan.accent, color: C.white, fontSize: '14px', fontWeight: 700, textDecoration: 'none', boxShadow: `0 12px 30px ${plan.accent}55` }}>
+              {plan.cta} <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 270px), 1fr))', gap: '14px', alignItems: 'stretch' }}>
-          {plans.map((plan, i) => {
-            const isPink = plan.accent === C.pink
-            return (
-              <article key={plan.name} style={{ display: 'flex', flexDirection: 'column', background: 'rgba(7,25,71,0.72)', border: `1px solid ${isPink ? C.pinkBorder : C.blueBorder}`, borderRadius: '14px', padding: '22px' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '14px' }}>
-                  <div style={{ color: plan.accent, background: isPink ? C.pinkGlass : C.blueGlass, borderRadius: '12px', padding: '6px', flexShrink: 0, display: 'flex' }}>
-                    <BluGoIllustration index={i} />
-                  </div>
-                  <div>
-                    <div style={{ color: plan.accent, fontSize: '11px', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }}>{plan.tier}</div>
-                    <h4 style={{ color: C.white, fontSize: '19px', fontWeight: 700, margin: '3px 0 0' }}>{plan.name}</h4>
-                  </div>
-                </div>
-                <div style={{ color: C.white, fontSize: '24px', fontWeight: 700, lineHeight: 1.2 }}>{plan.price}</div>
-                <div style={{ color: C.tertiary, fontSize: '12px', margin: '3px 0 12px' }}>{plan.priceNote}</div>
-                <p style={{ color: C.secondary, fontSize: '14px', lineHeight: 1.6, margin: '0 0 14px' }}>{plan.tagline}</p>
-
-                <div style={label}>{t('blugo.includes')}</div>
-                <ul style={{ margin: '0 0 14px', paddingLeft: '18px' }}>
-                  {plan.items.map((item) => <li key={item} style={{ fontSize: '13px', color: C.secondary, lineHeight: 1.6, marginBottom: '3px' }}>{item}</li>)}
-                </ul>
-
-                {plan.notes.map((note) => (
-                  <p key={note} style={{ fontSize: '13px', color: C.white, lineHeight: 1.55, margin: '0 0 14px', background: 'rgba(255,255,255,0.05)', borderLeft: `2px solid ${plan.accent}`, borderRadius: '4px', padding: '8px 10px' }}>{note}</p>
-                ))}
-
-                <div style={label}>{t('blugo.ideal')}</div>
-                <p style={{ fontSize: '13px', color: C.secondary, lineHeight: 1.6, margin: '0 0 14px' }}>{plan.idealFor}</p>
-
-                <div style={label}>{t('blugo.value')}</div>
-                <p style={{ fontSize: '13px', color: C.secondary, lineHeight: 1.6, margin: '0 0 18px' }}>{plan.valueProp}</p>
-
-                <a href={whatsappHref(plan.cta)} target="_blank" rel="noopener noreferrer"
-                  style={{ marginTop: 'auto', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minHeight: '42px', padding: '10px 14px', borderRadius: '9px', background: plan.accent, color: C.white, fontSize: '13px', fontWeight: 700, textDecoration: 'none' }}>
-                  {plan.cta} <span aria-hidden="true" style={{ marginLeft: '8px' }}>↗</span>
-                </a>
-              </article>
-            )
-          })}
+        <div style={{ flex: '1 1 260px', minHeight: '240px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+          <div key={active} style={{ animation: 'fadeInUp 0.5s ease' }}>
+            <BluGoVisual index={active} accent={plan.accent} />
+          </div>
         </div>
       </div>
     </section>
