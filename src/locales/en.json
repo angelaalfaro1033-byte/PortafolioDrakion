@@ -1,16 +1,312 @@
 {
-  "language": { "label": "Language", "es": "ES", "en": "EN" },
-  "navigation": { "back": "Back to menu", "quienes": "Who are we?", "como": "How do we work?", "modelo": "Our service model", "lineas": "Business lines", "experiencia": "Experience and partnerships", "clientes": "Clients and partnerships", "gestion": "Project management", "tecnologias": "Technologies and tools", "contacto": "Contact" },
-  "cover": { "eyebrow": "Service portfolio", "title1": "Technology", "title2": "Innovation", "lead": "Technology innovation for solution development:", "description": "Development, consulting, support and efficient management.", "cta": "Explore portfolio" },
-  "menu": { "title": "Explore the portfolio", "description": "Select a section to learn more", "portfolio": "PORTFOLIO", "quienes": "Corporate identity", "como": "Methodology and approach", "modelo": "Three strategic pillars", "lineas": "6 service lines", "experiencia": "Industries and impact", "clientes": "14 clients · 4 partnerships", "gestion": "Capabilities and lifecycle", "tecnologias": "20+ tools", "contact": "Ibagué-Tolima · Colombia · contacto@drakiontech.com" },
-  "common": { "selectCard": "Select a card to explore", "selectLine": "Select a line to see its details", "close": "Close", "details": "View details", "all": "All", "clients": "Clients", "partnerships": "Partnerships", "activeClients": "Active clients", "strategicPartnerships": "Strategic partnerships" },
-  "about": { "title1": "Who are", "title2": "we?", "vision": { "title": "Vision", "preview": "Develop solutions through technology innovation", "content": "To be a leading company in innovative technology solutions, recognized nationally and internationally for integrating agile development, artificial intelligence and specialized talent." }, "mission": { "title": "Mission", "preview": "Transform ideas into digital solutions", "content": "Transform ideas into digital solutions through agile methodologies, skilled talent and technology tools that address business needs." }, "values": { "title": "Corporate values", "preview": "Innovation · Closeness · Excellence · Integrity", "content": "Continuous innovation, closeness, technical excellence, integrity and commitment to results. Technology is the means, and people guide every development." }, "statement": "Drakion Tech develops digital solutions that turn ideas into capabilities aligned with business needs." },
-  "how": { "title1": "How do we", "title2": "work?", "description": "We develop tailored software solutions through agile methodologies and technology innovation. Our work combines talent and experience to build scalable, high-quality developments suited to diverse operating environments. A close approach and digital tools enable efficient, sustainable processes nationally and internationally.", "capabilities": ["Process optimization", "Scalability and flexibility", "Information security", "Web and mobile application development", "Access and availability", "User experience", "Interactive features", "Research into new technologies and methodologies"] },
-  "model": { "title1": "Business", "title2": "model", "description": "Our service model is structured around three core pillars.", "pillars": [{ "title": "Exploring emerging technologies", "description": "We research and adopt technology trends to incorporate relevant alternatives into solution development." }, { "title": "Optimizing development methodologies", "description": "We apply agile frameworks and software engineering best practices to bring quality, speed and efficiency to every project." }, { "title": "Continuous innovation", "description": "We maintain a culture of continual improvement that incorporates new ideas, tools and methodologies as our developments evolve." }] },
-  "business": { "title1": "Solutions for", "title2": "your business", "description": "Every business challenge can become an opportunity to improve. Tell us what is happening and we will help you find a way forward.", "lines": [{ "problem": "Are your tools no longer suited to the way your business works?", "title": "Tailored software development", "explanation": "We create applications and systems that fit your processes, giving your team useful tools today that can evolve as your business grows.", "items": ["Keep track of inventory and sales.", "Organize customers and operations.", "Build an idea of your own."], "cta": "I want a solution made for my business" }, { "problem": "Does your team need support to move projects forward?", "title": "Staff Augmentation", "explanation": "We add specialized technology talent to expand your team’s capacity when it matters.", "items": ["Bring in professionals to build applications.", "Support teams with heavy workloads.", "Add expertise for specific projects."], "cta": "I want to strengthen my team" }, { "problem": "Would you like to leave manual work behind without a large investment?", "title": "Low-Cost solutions", "explanation": "We digitize tasks with practical, affordable solutions, making use of existing tools when the project allows.", "items": ["Reduce reliance on spreadsheets.", "Keep information in one place.", "Organize business activities."], "cta": "I want to digitize my business" }, { "problem": "Does your team lose time on repetitive tasks or answering inquiries?", "title": "Artificial intelligence and automation", "explanation": "We automate repetitive activities so your team can spend more time serving customers, generating sales and growing the business.", "items": ["Prepare quotes with less manual work.", "Answer inquiries and follow up with customers.", "Organize and process information automatically."], "cta": "I want to give my team time back" }, { "problem": "Are your projects delayed or not moving as expected?", "title": "Project management", "explanation": "We help you organize and oversee the work, giving you clarity on priorities, progress and risks.", "items": ["Organize tasks and priorities.", "Track progress and deliveries.", "Spot risks before they become problems."], "cta": "I want more control over my projects" }, { "problem": "Are technology issues interrupting your business?", "title": "Technology support and maintenance", "explanation": "We help keep your systems running, resolve issues and reduce interruptions that affect your business activities.", "items": ["Resolve technology issues.", "Perform preventive maintenance.", "Identify failures that could affect operations."], "cta": "I want to protect my operations" }] },
-  "tap": { "eyebrow": "Drakion Tech innovation", "title": "Drakion Tap · Change your details. Not your card.", "description": "A smart business card that shares your information when placed near a phone and can be updated whenever you need it—without reprinting.", "steps": ["Your physical card", "Hold it near a phone", "Updatable information"] },
-  "experience": { "title1": "Experience", "title2": "and partnerships", "description1": "We develop technology solutions for industries such as insurance, agriculture, hydrocarbons, technology, healthcare, education, retail and financial services. This experience brings insight into each sector's specific characteristics.", "description2": "Our approach combines closeness, contextual understanding and digital tools to develop efficient, sustainable solutions nationally and internationally.", "industriesTitle": "Industries we serve", "industries": ["Insurance", "Agriculture", "Hydrocarbons", "Technology", "Healthcare", "Education", "Retail", "Financial services"] },
-  "projects": { "title1": "Capabilities of effective", "title2": "project management", "description": "Project management, supported by trained managers, brings key capabilities to technology solution development:", "benefits": ["Risk and cost management", "Management transparency", "Quality and deadline compliance", "Web development project lifecycle"] },
-  "technology": { "title1": "Technologies", "title2": "and tools", "description": "Our portfolio of tools and platforms enables the integration of technologies for solution development. Their use brings innovation and agility to the technology process.", "groups": ["AI and data", "Infrastructure and cloud", "Backend and languages", "Frontend and mobile"] },
-  "contact": { "title": "Let's connect", "description": "We are available to discuss technology initiatives and development needs.", "phone": "Phone", "email": "Email", "location": "Location", "website": "Website", "locationValue": "Ibagué-Tolima, Colombia", "open": "Open {{label}}: {{value}} in a new tab" }
+  "language": {
+    "label": "Language",
+    "es": "ES",
+    "en": "EN"
+  },
+  "navigation": {
+    "back": "Back to menu",
+    "quienes": "Who are we?",
+    "como": "How do we work?",
+    "modelo": "Our service model",
+    "lineas": "Business lines",
+    "experiencia": "Experience and partnerships",
+    "clientes": "Clients and partnerships",
+    "gestion": "Project management",
+    "tecnologias": "Technologies and tools",
+    "contacto": "Contact"
+  },
+  "cover": {
+    "eyebrow": "Service portfolio",
+    "title1": "Technology",
+    "title2": "Innovation",
+    "lead": "Technology innovation for solution development:",
+    "description": "Development, consulting, support and efficient management.",
+    "cta": "Explore portfolio"
+  },
+  "menu": {
+    "title": "Explore the portfolio",
+    "description": "Select a section to learn more",
+    "portfolio": "PORTFOLIO",
+    "quienes": "Corporate identity",
+    "como": "Methodology and approach",
+    "modelo": "Three strategic pillars",
+    "lineas": "6 service lines + BLU GO",
+    "experiencia": "Industries and impact",
+    "clientes": "14 clients · 4 partnerships",
+    "gestion": "Capabilities and lifecycle",
+    "tecnologias": "20+ tools",
+    "contact": "Ibagué-Tolima · Colombia · contacto@drakiontech.com"
+  },
+  "common": {
+    "selectCard": "Select a card to explore",
+    "selectLine": "Select a line to see its details",
+    "close": "Close",
+    "details": "View details",
+    "all": "All",
+    "clients": "Clients",
+    "partnerships": "Partnerships",
+    "activeClients": "Active clients",
+    "strategicPartnerships": "Strategic partnerships",
+    "previousSection": "Previous section",
+    "nextSection": "Next section"
+  },
+  "about": {
+    "title1": "Who are",
+    "title2": "we?",
+    "vision": {
+      "title": "Vision",
+      "preview": "To be the technology partner that turns opportunities into growth",
+      "content": "By **2031**, to be the **technology partner** that helps businesses discover and seize the value they are not yet seeing and turn it into **growth opportunities.**"
+    },
+    "mission": {
+      "title": "Mission",
+      "preview": "Detect opportunities and turn them into a competitive advantage",
+      "content": "To detect opportunities, hidden costs and room for improvement in businesses, and turn them into solutions that generate **value, productivity and growth**, transforming them into a competitive advantage."
+    },
+    "values": {
+      "title": "Corporate values",
+      "preview": "Innovation · Closeness · Excellence · Integrity",
+      "content": "Continuous innovation, closeness, technical excellence, integrity and commitment to results. Technology is the means, and people guide every development."
+    },
+    "statement": "Drakion Tech develops digital solutions that turn ideas into capabilities aligned with business needs."
+  },
+  "how": {
+    "title1": "How do we",
+    "title2": "work?",
+    "description": "We develop tailored software solutions through agile methodologies and technology innovation. Our work combines talent and experience to build scalable, high-quality developments suited to diverse operating environments. A close approach and digital tools enable efficient, sustainable processes nationally and internationally.",
+    "capabilities": [
+      "Process optimization",
+      "Scalability and flexibility",
+      "Information security",
+      "Web and mobile application development",
+      "Access and availability",
+      "User experience",
+      "Interactive features",
+      "Research into new technologies and methodologies"
+    ]
+  },
+  "model": {
+    "title1": "Business",
+    "title2": "model",
+    "description": "Our service model is structured around three core pillars.",
+    "pillars": [
+      {
+        "title": "Exploring emerging technologies",
+        "description": "We research and adopt technology trends to incorporate relevant alternatives into solution development."
+      },
+      {
+        "title": "Optimizing development methodologies",
+        "description": "We apply agile frameworks and software engineering best practices to bring quality, speed and efficiency to every project."
+      },
+      {
+        "title": "Continuous innovation",
+        "description": "We maintain a culture of continual improvement that incorporates new ideas, tools and methodologies as our developments evolve."
+      }
+    ]
+  },
+  "business": {
+    "title1": "Solutions for",
+    "title2": "your business",
+    "description": "Every business challenge can become an opportunity to improve. Tell us what is happening and we will help you find a way forward.",
+    "lines": [
+      {
+        "problem": "Are your tools no longer suited to the way your business works?",
+        "title": "Tailored software development",
+        "explanation": "We create applications and systems that fit your processes, giving your team useful tools today that can evolve as your business grows.",
+        "items": [
+          "Keep track of inventory and sales.",
+          "Organize customers and operations.",
+          "Build an idea of your own."
+        ],
+        "cta": "I want a solution made for my business"
+      },
+      {
+        "problem": "Does your team need support to move projects forward?",
+        "title": "Staff Augmentation",
+        "explanation": "We add specialized technology talent to expand your team’s capacity when it matters.",
+        "items": [
+          "Bring in professionals to build applications.",
+          "Support teams with heavy workloads.",
+          "Add expertise for specific projects."
+        ],
+        "cta": "I want to strengthen my team"
+      },
+      {
+        "problem": "Would you like to leave manual work behind without a large investment?",
+        "title": "Low-Cost solutions",
+        "explanation": "We digitize tasks with practical, affordable solutions, making use of existing tools when the project allows.",
+        "items": [
+          "Reduce reliance on spreadsheets.",
+          "Keep information in one place.",
+          "Organize business activities."
+        ],
+        "cta": "I want to digitize my business"
+      },
+      {
+        "problem": "Does your team lose time on repetitive tasks or answering inquiries?",
+        "title": "Artificial intelligence and automation",
+        "explanation": "We automate repetitive activities so your team can spend more time serving customers, generating sales and growing the business.",
+        "items": [
+          "Prepare quotes with less manual work.",
+          "Answer inquiries and follow up with customers.",
+          "Organize and process information automatically."
+        ],
+        "cta": "I want to give my team time back"
+      },
+      {
+        "problem": "Are your projects delayed or not moving as expected?",
+        "title": "Project management",
+        "explanation": "We help you organize and oversee the work, giving you clarity on priorities, progress and risks.",
+        "items": [
+          "Organize tasks and priorities.",
+          "Track progress and deliveries.",
+          "Spot risks before they become problems."
+        ],
+        "cta": "I want more control over my projects"
+      },
+      {
+        "problem": "Are technology issues interrupting your business?",
+        "title": "Technology support and maintenance",
+        "explanation": "We help keep your systems running, resolve issues and reduce interruptions that affect your business activities.",
+        "items": [
+          "Resolve technology issues.",
+          "Perform preventive maintenance.",
+          "Identify failures that could affect operations."
+        ],
+        "cta": "I want to protect my operations"
+      }
+    ]
+  },
+  "experience": {
+    "title1": "Experience",
+    "title2": "and partnerships",
+    "description1": "We develop technology solutions for industries such as insurance, agriculture, hydrocarbons, technology, healthcare, education, retail and financial services. This experience brings insight into each sector's specific characteristics.",
+    "description2": "Our approach combines closeness, contextual understanding and digital tools to develop efficient, sustainable solutions nationally and internationally.",
+    "industriesTitle": "Industries we serve",
+    "industries": [
+      "Insurance",
+      "Agriculture",
+      "Hydrocarbons",
+      "Technology",
+      "Healthcare",
+      "Education",
+      "Retail",
+      "Financial services"
+    ]
+  },
+  "projects": {
+    "title1": "Capabilities of effective",
+    "title2": "project management",
+    "description": "Project management, supported by trained managers, brings key capabilities to technology solution development:",
+    "benefits": [
+      "Risk and cost management",
+      "Management transparency",
+      "Quality and deadline compliance",
+      "Web development project lifecycle"
+    ]
+  },
+  "technology": {
+    "title1": "Technologies",
+    "title2": "and tools",
+    "description": "Our portfolio of tools and platforms enables the integration of technologies for solution development. Their use brings innovation and agility to the technology process.",
+    "groups": [
+      "AI and data",
+      "Infrastructure and cloud",
+      "Backend and languages",
+      "Frontend and mobile"
+    ]
+  },
+  "contact": {
+    "title": "Let's connect",
+    "description": "We are available to discuss technology initiatives and development needs.",
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "website": "Website",
+    "locationValue": "Ibagué-Tolima, Colombia",
+    "open": "Open {{label}}: {{value}} in a new tab"
+  },
+  "blugo": {
+    "eyebrow": "Drakion Tech innovation",
+    "title": "BLU GO · Connect with a single tap",
+    "description": "BLU GO is a solution by REDHAT IT SOLUTIONS S.A.S. (Drakion Tech) for sharing contact information, presenting businesses and making it easier to interact with customers through cards and physical items with NFC technology and QR codes.",
+    "purpose": "Its purpose is to make it easier for people and businesses to connect, project a professional image and let customers reach your information easily from their phones.",
+    "steps": [
+      "Physical NFC or QR item",
+      "Hold it near a phone",
+      "Always up-to-date information"
+    ],
+    "includes": "What's included?",
+    "ideal": "Ideal for",
+    "value": "Value proposition",
+    "plans": [
+      {
+        "tier": "Basic plan",
+        "name": "BLU GO Lite",
+        "price": "COP 119,900",
+        "priceNote": "VAT included.",
+        "tagline": "A simple way to share your professional information.",
+        "items": [
+          "Physical card with NFC technology.",
+          "QR code as an alternative way to access it.",
+          "A personalized landing page.",
+          "One tab with up to 4 links.",
+          "Access to the information from a phone.",
+          "Information managed and updated by Drakion Tech."
+        ],
+        "notes": [],
+        "idealFor": "Freelancers, entrepreneurs and professionals who need to share their contact details and social media quickly.",
+        "valueProp": "Share your contact details with a single tap, without handing out traditional business cards.",
+        "cta": "I want BLU GO Lite"
+      },
+      {
+        "tier": "Personalized plan",
+        "name": "BLU GO Pro",
+        "price": "COP 299,900",
+        "priceNote": "50% deposit: COP 149,950.",
+        "tagline": "A digital presentation tailored to your professional identity.",
+        "items": [
+          "Physical card with NFC technology.",
+          "QR code as an alternative way to access it.",
+          "Personalized landing page.",
+          "Custom colors and typography.",
+          "Social media integration.",
+          "Photos and videos.",
+          "Portfolio of services or work.",
+          "Contact details and channels.",
+          "Information managed and updated by Drakion Tech."
+        ],
+        "notes": [
+          "Delivery time: 10 business days after receiving the deposit and all the required information."
+        ],
+        "idealFor": "Professionals, business owners, entrepreneurs, sales advisors and anyone who wants to project a more complete and distinctive image.",
+        "valueProp": "Turn your business card into a digital space that shows who you are, what you do and how people can reach you.",
+        "cta": "I want BLU GO Pro"
+      },
+      {
+        "tier": "Business solution",
+        "name": "BLU GO Business",
+        "price": "COP 650,000",
+        "priceNote": "Includes 5 acrylic stands, 15 × 10 cm.",
+        "tagline": "A digital solution to improve your customers' experience.",
+        "items": [
+          "5 acrylic stands, 15 × 10 cm.",
+          "NFC technology and QR access.",
+          "Digital menu.",
+          "Order summary and shopping cart.",
+          "Access to Google reviews.",
+          "Waiting games to entertain customers.",
+          "Interactive prize wheel.",
+          "Information managed through Google Sheets."
+        ],
+        "notes": [
+          "Updates: the business can manage its menu information through Google Sheets."
+        ],
+        "idealFor": "Restaurants, cafés, bakeries and food businesses looking to make their products easier to browse and improve their customers' experience.",
+        "valueProp": "Transform your customers' experience with an interactive digital menu that makes browsing, ordering and engaging with your business easier.",
+        "cta": "I want BLU GO Business"
+      }
+    ]
+  }
 }
